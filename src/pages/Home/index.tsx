@@ -7,10 +7,12 @@ import { ClientsSection } from './sections/ClientsSection';
 import { CoachingSection } from './sections/CoachingSection';
 import { CoreValues } from './sections/CoreValues';
 import { HeroSectionHome } from './sections/HeroSectionHome';
+import { RegHubBanner } from './sections/RegHubBanner';
 import { InFocusSection } from './sections/InFocusSection';
 import { InsightsDownloads } from './sections/InsightsDownload';
 import { ServicesSection } from './sections/ServicesSection';
 import { WhoWeAreHome } from './sections/WhoWeAreHome';
+import { CertInBanner } from './sections/CertInBanner';
 
 // Chat Button Component
 const ChatButton: React.FC = () => {
@@ -45,9 +47,11 @@ const Home: React.FC = () => {
       <Navbar />
       <div className="h-6 bg-white"></div>
       <HeroSectionHome />
+      <CertInBanner />
       <WhoWeAreHome />
       <CoreValues />
       <ServicesSection />
+      <RegHubBanner />
       <InFocusSection />
       {/* PBGA – Executive Coaching promo (links to /contact & /executive-coaching#pbga) */}
       <PBGASection variant="compact" />
