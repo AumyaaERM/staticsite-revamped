@@ -13,8 +13,8 @@
  * Uses only react-router-dom + lucide-react (both already in package.json).
  */
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Award, ClipboardCheck, Layers, LockKeyhole, ShieldCheck } from 'lucide-react';
+// import { Link } from 'react-router-dom';
+import { Award, ClipboardCheck, Layers, LockKeyhole, ShieldCheck } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
 const YELLOW = '#FCD421';
