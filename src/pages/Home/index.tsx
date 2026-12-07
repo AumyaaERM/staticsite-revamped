@@ -12,6 +12,7 @@ import { InFocusSection } from './sections/InFocusSection';
 import { InsightsDownloads } from './sections/InsightsDownload';
 import { ServicesSection } from './sections/ServicesSection';
 import { WhoWeAreHome } from './sections/WhoWeAreHome';
+import { CertInBanner } from './sections/CertInBanner';
 
 // Chat Button Component
 const ChatButton: React.FC = () => {
@@ -46,6 +47,7 @@ const Home: React.FC = () => {
       <Navbar />
       <div className="h-6 bg-white"></div>
       <HeroSectionHome />
+      <CertInBanner />
       <WhoWeAreHome />
       <CoreValues />
       <ServicesSection />
