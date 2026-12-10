@@ -14,6 +14,10 @@ import { ServicesSection } from './sections/ServicesSection';
 import { WhoWeAreHome } from './sections/WhoWeAreHome';
 import { CertInBanner } from './sections/CertInBanner';
 
+import { CertInTopBar } from './sections/CertInTopBar';
+import { CertInSpotlight } from './sections/CertInSpotlight';
+
+
 // Chat Button Component
 const ChatButton: React.FC = () => {
   return (
@@ -44,10 +48,14 @@ const Home: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-white">
+      <CertInTopBar />
       <Navbar />
       <div className="h-6 bg-white"></div>
       <HeroSectionHome />
       <CertInBanner />
+      {/* <CertInEditorial /> */}
+<CertInSpotlight />
+{/* <CertInAnnouncement /> */}
       <WhoWeAreHome />
       <CoreValues />
       <ServicesSection />

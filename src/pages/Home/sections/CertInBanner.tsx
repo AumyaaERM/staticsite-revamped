@@ -1,17 +1,4 @@
-/**
- * Aumyaa – CERT-In Empanelled announcement (homepage).
- *
- * 1. Save as  src/pages/Home/sections/CertInBanner.tsx
- * 2. Put the logo at  public/images/home/cert-in-logo.png
- * 3. In src/pages/Home/index.tsx:
- *      import { CertInBanner } from './sections/CertInBanner';
- *      ...
- *      <HeroSectionHome />
- *      <CertInBanner />      // <- directly under the hero
- *      <WhoWeAreHome />
- *
- * Uses only react-router-dom + lucide-react (both already in package.json).
- */
+
 import React from 'react';
 // import { Link } from 'react-router-dom';
 import { Award, ClipboardCheck, Layers, LockKeyhole, ShieldCheck } from 'lucide-react';
