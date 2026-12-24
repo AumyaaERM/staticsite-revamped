@@ -52,10 +52,8 @@ const Home: React.FC = () => {
       <Navbar />
       <div className="h-6 bg-white"></div>
       <HeroSectionHome />
-      <CertInBanner />
-      {/* <CertInEditorial /> */}
-<CertInSpotlight />
-{/* <CertInAnnouncement /> */}
+      {/* <CertInBanner />
+<CertInSpotlight /> */}
       <WhoWeAreHome />
       <CoreValues />
       <ServicesSection />

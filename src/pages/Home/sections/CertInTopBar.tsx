@@ -62,25 +62,25 @@ export function CertInTopBar() {
           <ShieldCheck className="h-4 w-4" strokeWidth={2.25} />
         </span>
 
-        <span
+        {/* <span
           className="hidden shrink-0 rounded-full border border-[#FCD421]/60 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.14em] text-[#FCD421] md:inline-block"
           style={{ fontFamily: 'Days One, sans-serif' }}
         >
           Milestone
-        </span>
+        </span> */}
 
         <p className="m-0 text-[12.5px] leading-snug text-gray-200 sm:text-sm">
-          Aumyaa is now a <strong className="font-bold text-[#FCD421]">CERT-In Empanelled</strong> Information
+          Aumyaa is a <strong className="font-bold text-[#FCD421]">CERT-In Empanelled</strong> Information
           Security Auditing Organisation.
         </p>
 
         <Link
-          to="/contact"
+          to="/about"
           style={{ color: '#fff' }}
           className="group hidden shrink-0 items-center gap-1.5 text-sm font-semibold no-underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FCD421] sm:inline-flex"
         >
           <span className="border-b border-[#FCD421] pb-px transition-colors group-hover:text-[#FCD421]">
-            Contact us
+            About us
           </span>
           <ArrowRight
             className="h-4 w-4 text-[#FCD421] transition-transform group-hover:translate-x-1"
