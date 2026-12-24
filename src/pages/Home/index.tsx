@@ -12,10 +12,8 @@ import { InFocusSection } from './sections/InFocusSection';
 import { InsightsDownloads } from './sections/InsightsDownload';
 import { ServicesSection } from './sections/ServicesSection';
 import { WhoWeAreHome } from './sections/WhoWeAreHome';
-import { CertInBanner } from './sections/CertInBanner';
 
 import { CertInTopBar } from './sections/CertInTopBar';
-import { CertInSpotlight } from './sections/CertInSpotlight';
 
 
 // Chat Button Component
